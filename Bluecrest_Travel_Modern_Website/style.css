@@ -1,0 +1,152 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f9ff;
+  color: #102033;
+}
+
+header {
+  background: #07192b;
+  color: white;
+  padding: 18px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.logo-box {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo {
+  width: 90px;
+  border-radius: 12px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #79dfff;
+}
+
+.hero {
+  min-height: 420px;
+  background:
+    linear-gradient(rgba(7,25,43,0.65), rgba(7,25,43,0.65)),
+    url("bluecrest-logo.png.png");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 20px;
+  max-width: 700px;
+}
+
+.btn {
+  display: inline-block;
+  background: #3ba3ff;
+  color: white;
+  padding: 13px 22px;
+  margin-top: 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.container {
+  max-width: 1150px;
+  margin: auto;
+  padding: 45px 20px;
+}
+
+.page-title {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #0b315c;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.card h3 {
+  color: #167bd8;
+  margin-bottom: 10px;
+}
+
+.banner {
+  background: linear-gradient(135deg, #3ba3ff, #83e5f4);
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
+  margin: 30px 0;
+}
+
+.gallery-img {
+  width: 100%;
+  border-radius: 12px;
+  margin-top: 10px;
+}
+
+footer {
+  background: #07192b;
+  color: white;
+  text-align: center;
+  padding: 18px;
+  margin-top: 40px;
+}
+
+@media (max-width: 700px) {
+  header {
+    text-align: center;
+    justify-content: center;
+  }
+
+  nav {
+    margin-top: 15px;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 8px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+}
